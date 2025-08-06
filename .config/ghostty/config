@@ -13,16 +13,16 @@ keybind = ctrl+t=new_tab
 title = "Ghostty"
 maximize=true
 window-theme = ghostty
-# window-titlebar-background = #1a181e
-# window-titlebar-foreground = #ffffff
-# window-title-font-family = "Source Code Pro"
+window-titlebar-foreground = #7f7f7f
+window-titlebar-background = #0b0808
+window-title-font-family = "Poppins"
+window-padding-x = 15, 15
 
 
 
 # gtk-titlebar = true
 # window-decoration = true
 # gtk-titlebar-hide-when-maximized = true
-window-padding-x = 10, 10
 # copy-on-select = clipboard
 # clipboard-trim-trailing-spaces= true
 # custom-shader = "~/.config/ghostty/shaders/block_shader.glsl"
