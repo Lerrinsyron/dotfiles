@@ -1,0 +1,29 @@
+font-family = "Source Code Pro"
+font-size = 14
+theme = Aura
+mouse-hide-while-typing = true
+focus-follows-mouse = true
+adjust-cell-height = 20%
+
+# keybindings
+keybind = ctrl+t=new_tab
+# quick_terminal-position = center
+
+
+title = "Ghostty"
+maximize=true
+window-theme = ghostty
+# window-titlebar-background = #1a181e
+# window-titlebar-foreground = #ffffff
+# window-title-font-family = "Source Code Pro"
+
+
+
+# gtk-titlebar = true
+# window-decoration = true
+# gtk-titlebar-hide-when-maximized = true
+window-padding-x = 10, 10
+# copy-on-select = clipboard
+# clipboard-trim-trailing-spaces= true
+# custom-shader = "~/.config/ghostty/shaders/block_shader.glsl"
+
