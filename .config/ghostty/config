@@ -1,29 +1,33 @@
+theme = Aura
 font-family = "Source Code Pro"
 font-size = 14
-theme = Aura
-mouse-hide-while-typing = true
-focus-follows-mouse = true
-adjust-cell-height = 20%
-
-# keybindings
-keybind = ctrl+t=new_tab
-# quick_terminal-position = center
-
-
-title = "Ghostty"
-maximize=true
+maximize = true
 window-theme = ghostty
-window-titlebar-foreground = #7f7f7f
-window-titlebar-background = #0b0808
-window-title-font-family = "Poppins"
-window-padding-x = 15, 15
+gtk-titlebar-style=tabs
+adjust-cell-height = 20%
+window-padding-y = 0
+window-padding-x = 0
 
+focus-follows-mouse = true
+mouse-hide-while-typing = true
+clipboard-trim-trailing-spaces = true
+cursor-style = bar
+confirm-close-surface = false
+desktop-notifications = true
+auto-update = check
+working-directory = home
 
+keybind = alt+q=toggle_quick_terminal 
+keybind = ctrl+t=new_tab
+keybind = ctrl+w=close_tab
+keybind = ctrl+h=goto_split:left 
+keybind = ctrl+l=goto_split:right
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
 
-# gtk-titlebar = true
-# window-decoration = true
-# gtk-titlebar-hide-when-maximized = true
 # copy-on-select = clipboard
-# clipboard-trim-trailing-spaces= true
-# custom-shader = "~/.config/ghostty/shaders/block_shader.glsl"
+#background = #6d687b
 
+# scroll_to_top = true
+
+#line-height=4

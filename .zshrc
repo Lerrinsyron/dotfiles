@@ -1,4 +1,4 @@
-ZSH_COMPDUMP=/home/shnaydrr/.cache/zsh/.zcompdump
+# ZSH_COMPDUMP=/home/shnaydrr/.cache/zsh/.zcompdump
  
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
@@ -21,8 +21,10 @@ zinit light zsh-users/zsh-completions
 zinit light zsh-users/zsh-autosuggestions
 zinit light Aloxaf/fzf-tab
 
-# Load completions
+#Load completions
 autoload -Uz compinit && compinit
+
+# PROMPT="%B%n@%m:%~%b$"
 
 # History
 HISTSIZE=5000
@@ -49,12 +51,12 @@ bindkey "\e[3;5~" kill-word
 bindkey "^H" backward-kill-word
 
 #Custom aliases
-alias b=/usr/bin/bpytop
 alias c=/usr/bin/code
 alias d=/usr/bin/dict
 alias r=/usr/bin/ranger
 alias t=/usr/bin/trans
 alias n=/usr/sbin/nethogs
+alias b=/usr/bin/btop
 alias v="nvim"
 alias p="python"
 
@@ -68,3 +70,6 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 # Shell integrations
 eval "$(fzf --zsh)"
 eval "$(zoxide init --cmd cd zsh)"
+
+# Custom executables
+export PATH="$HOME/.local/bin:$PATH"
