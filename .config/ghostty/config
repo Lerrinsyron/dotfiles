@@ -4,9 +4,10 @@ font-size = 14
 maximize = true
 window-theme = ghostty
 gtk-titlebar-style=tabs
-adjust-cell-height = 20%
 window-padding-y = 0
 window-padding-x = 0
+unfocused-split-opacity = 0.45
+#bell-feature = audio
 
 focus-follows-mouse = true
 mouse-hide-while-typing = true
@@ -14,12 +15,12 @@ clipboard-trim-trailing-spaces = true
 cursor-style = bar
 confirm-close-surface = false
 desktop-notifications = true
-auto-update = check
+auto-update = download
+auto-update-channel = tip
 working-directory = home
 
 keybind = alt+q=toggle_quick_terminal 
 keybind = ctrl+t=new_tab
-keybind = ctrl+w=close_tab
 keybind = ctrl+h=goto_split:left 
 keybind = ctrl+l=goto_split:right
 keybind = ctrl+j=goto_split:down
@@ -30,4 +31,5 @@ keybind = ctrl+k=goto_split:up
 
 # scroll_to_top = true
 
-#line-height=4
+#line-height=15
+#adjust-cell-height = 0.1%

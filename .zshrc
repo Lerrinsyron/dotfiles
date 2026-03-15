@@ -59,6 +59,7 @@ alias n=/usr/sbin/nethogs
 alias b=/usr/bin/btop
 alias v="nvim"
 alias p="python"
+alias gdb="gdb -q"
 
 # Completion styling
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
@@ -73,3 +74,6 @@ eval "$(zoxide init --cmd cd zsh)"
 
 # Custom executables
 export PATH="$HOME/.local/bin:$PATH"
+
+# To customize prompt, run `p10k configure` or edit ~/dotfiles/.p10k.zsh.
+[[ ! -f ~/dotfiles/.p10k.zsh ]] || source ~/dotfiles/.p10k.zsh
